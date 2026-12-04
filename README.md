@@ -4,7 +4,7 @@ This receiver displays steering packets sent by the Android app. By default it u
 
 ## Desktop app and QR pairing
 
-1. Install the QR image dependency once: `py -3 -m pip install -r D:\Gyroscopev1\receiver\requirements-desktop.txt`.
+1. Install the QR image dependency once: `py -3 -m pip install -r C:\ur_folder_name\receiver\requirements-desktop.txt`.
 2. Double-click [start_gyro_desktop.bat](start_gyro_desktop.bat). It opens a dark desktop dashboard and starts the receiver automatically.
 3. Keep the laptop and phone on the same Wi-Fi. The app selects the laptop's active outbound IPv4 address and creates a QR code containing that address and port 5005. Use **Setup → Scan Laptop QR** on the phone; it fills the address and connects.
 
